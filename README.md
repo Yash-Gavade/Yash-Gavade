@@ -1,39 +1,21 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:123D32,100:047857&height=145&section=header&text=Yash%20Gavade&fontSize=48&fontColor=FFFFFF&desc=Natural%20Language%20Processing%20%7C%20Artificial%20Intelligence%20%7C%20Data%20Science&descSize=15&descAlignY=76" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:123D32,100:047857&height=145&section=header&text=Yash%20Gavade&fontSize=48&fontColor=FFFFFF&desc=AI%20%7C%20NLP%20%7C%20Machine%20Learning%20%7C%20Data%20Science&descSize=17&descAlignY=76" />
 
 ### M.Sc. Natural Language Processing
 **University of Trier, Germany**
 
-</div>
+Building practical AI systems, evaluating language models,
+and transforming data into actionable insights.
 
-## About Me
-
-I am a Master's student in Natural Language Processing with
-a background in Computer Engineering. My work focuses on
-building practical AI solutions, evaluating the reliability
-of language models, and transforming complex data into
-meaningful business insights.
-
-I am particularly interested in **Generative AI, Machine Learning,
-NLP, intelligent automation and data-driven applications.**
-
-<div align="center">
-
-📍 **Trier, Germany | Open to opportunities across Europe**
+📍 Trier, Germany · Open to opportunities across Europe
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-gavade/)
-[![Email](https://img.shields.io/badge/Email-Contact-64748B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashgavade10@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-047857?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yash-Gavade)
-
-<sub>Working Student · Internship · Research Assistant · Graduate Opportunities</sub>
-
-</div>
+[![Email](https://img.shields.io/badge/Email-Contact-475569?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashgavade10@gmail.com)
+![Open to Work](https://img.shields.io/badge/Open_to-Opportunities-047857?style=for-the-badge)
 
 ---
-
-<div align="center">
 
 ## Highlights
 
@@ -62,140 +44,148 @@ NLP, intelligent automation and data-driven applications.**
 </tr>
 </table>
 
-</div>
-
 ---
-
-<div align="center">
 
 ## Technical Expertise
 
-![Programming](https://img.shields.io/badge/Programming_%26_Data-475569?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-64748B?style=flat-square&logo=sqlite&logoColor=white)
 
-Python · SQL · PostgreSQL · SQLite · Pandas · NumPy
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square)
 
-![Machine Learning](https://img.shields.io/badge/AI_%26_Machine_Learning-2563A0?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-065F46?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-047857?style=flat-square)
+![AI Agents](https://img.shields.io/badge/AI_Agents-059669?style=flat-square)
+![Transformers](https://img.shields.io/badge/Transformers-0D9488?style=flat-square)
+![NLP](https://img.shields.io/badge/NLP-0D9488?style=flat-square)
 
-PyTorch · Scikit-learn · Hugging Face · XLM-RoBERTa
-
-![Generative AI](https://img.shields.io/badge/Generative_AI-059669?style=for-the-badge)
-
-LLMs · RAG · Transformers · AI Agents · LLM Evaluation
-
-![Analytics](https://img.shields.io/badge/Data_Analytics_%26_BI-047857?style=for-the-badge)
-
-Power BI · Tableau · Statistical Analysis · Data Visualization
-
-![Engineering](https://img.shields.io/badge/Software_Engineering_%26_Deployment-065F46?style=for-the-badge)
-
-FastAPI · REST APIs · Docker · Streamlit · Git
-
-</div>
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square)
+![Tableau](https://img.shields.io/badge/Tableau-4479A1?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
-
-<div align="center">
 
 ## Featured Projects
 
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 01 · [Skill Bridge](https://github.com/Yash-Gavade/Skill_Bridge)
-**AI-Powered Staff Optimization Platform**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=047857&height=45&text=Applied%20AI&fontSize=19&fontColor=FFFFFF" />
 
-Developed an intelligent staffing solution to match consultants
-with suitable projects based on skills and availability,
-addressing resource allocation and workforce planning challenges.
+<h3>Skill Bridge</h3>
 
-![Achievement](https://img.shields.io/badge/1st_Place-Exxeta_Challenge-047857?style=for-the-badge)
+<b>AI-Powered Staff Optimization</b>
 
-**Q-Hack Mannheim — Exxeta Challenge**
+Intelligent consultant-to-project matching based on skills,
+availability and business requirements.
 
-| Consultants | Business KPIs |
-| :---: | :---: |
-| **50+** | **10+** |
+<h2>1st Place</h2>
 
-`AI` `Data Analytics` `Tableau` `Automation`
+<b>Exxeta Challenge — Q-Hack Mannheim</b>
+
+<ul>
+<li><b>50+</b> consultants</li>
+<li><b>10+</b> business KPIs</li>
+</ul>
+
+<sub>AI · Tableau · Analytics · Automation</sub>
+
+<p><a href="https://github.com/Yash-Gavade/Skill_Bridge">View Repository →</a></p>
+
+</td>
+<td width="50%" valign="top">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=315D86&height=45&text=Agentic%20AI&fontSize=19&fontColor=FFFFFF" />
+
+<h3>NexusAI 360</h3>
+
+<b>Multi-Agent AI Automation Platform</b>
+
+Local-first AI platform designed to automate complex
+tasks using specialized AI agents.
+
+<h2>23 Tests</h2>
+
+<b>Passing backend tests</b>
+
+<ul>
+<li>Multi-agent orchestration</li>
+<li>Human-in-the-loop workflows</li>
+</ul>
+
+<sub>Python · FastAPI · Ollama · SQLite</sub>
+
+<p><i>In development</i></p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=475569&height=45&text=Data%20Analytics&fontSize=19&fontColor=FFFFFF" />
+
+<h3>CommerceIQ 360</h3>
+
+<b>Enterprise Analytics Platform</b>
+
+End-to-end analytics platform supporting data-driven
+e-commerce business decisions.
+
+<h2>311K+ Records</h2>
+
+<ul>
+<li><b>6</b> interactive Power BI dashboards</li>
+<li>SQL pipelines and business intelligence</li>
+<li>AI-assisted KPI interpretation</li>
+</ul>
+
+<sub>SQL · PostgreSQL · Power BI · Docker</sub>
+
+<p><i>In development</i></p>
+
+</td>
+<td width="50%" valign="top">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=065F46&height=45&text=AI%20%26%20NLP%20Research&fontSize=19&fontColor=FFFFFF" />
+
+<h3>AI & NLP Research</h3>
+
+<b>Reliable AI and Multilingual NLP</b>
+
+<p>
+<b><a href="https://github.com/Yash-Gavade/ReasonShift">ReasonShift</a></b><br>
+LLM consistency and robustness.<br>
+<b>360 evaluation inputs · 3 models</b>
+</p>
+
+<p>
+<b><a href="https://github.com/Yash-Gavade/FaithfulLLM">FaithfulLLM</a></b><br>
+Reliability of AI-generated explanations.<br>
+<b>900 evaluation inputs · 3 datasets</b>
+</p>
+
+<p>
+<b><a href="https://github.com/Yash-Gavade/LuxNLP">LuxNLP</a></b><br>
+Luxembourgish named entity recognition.<br>
+<b>41,723 sentences · 82.16% F1-score</b>
+</p>
+
+<sub>PyTorch · Transformers · XLM-RoBERTa</sub>
+
+</td>
+</tr>
+</table>
 
 ---
-
-### 02 · NexusAI 360
-**Multi-Agent AI Automation Platform**
-
-Building a local-first AI platform that converts natural-language
-goals into executable workflows using specialized agents,
-structured planning and human-in-the-loop approvals.
-
-![Tests](https://img.shields.io/badge/23-Passing_Backend_Tests-047857?style=flat-square)
-![Status](https://img.shields.io/badge/Status-In_Development-64748B?style=flat-square)
-
-`Python` `FastAPI` `Ollama` `SQLite` `Agentic AI`
-
----
-
-### 03 · CommerceIQ 360
-**Enterprise Data Analytics & Business Intelligence**
-
-Developed an end-to-end analytics platform to transform
-e-commerce transaction data into insights for customer,
-revenue, product and operational decision-making.
-
-| Records Processed | Power BI Dashboards |
-| :---: | :---: |
-| **311,000+** | **6** |
-
-![Status](https://img.shields.io/badge/Status-In_Development-64748B?style=flat-square)
-
-`Python` `SQL` `PostgreSQL` `Power BI` `FastAPI` `Docker`
-
----
-
-### 04 · [ReasonShift](https://github.com/Yash-Gavade/ReasonShift)
-**LLM Reliability, Robustness & Answer Consistency**
-
-Investigated whether language models produce consistent answers
-when semantically equivalent questions are reformulated,
-helping assess their reliability in real-world applications.
-
-| Language Models | Evaluation Inputs |
-| :---: | :---: |
-| **3** | **360** |
-
-`Python` `Hugging Face` `LLM Evaluation` `Statistical Analysis`
-
----
-
-### 05 · [FaithfulLLM](https://github.com/Yash-Gavade/FaithfulLLM)
-**Explainable & Trustworthy Artificial Intelligence**
-
-Investigated whether explanations generated by language models
-genuinely support their predicted answers, addressing
-the reliability of AI-generated reasoning.
-
-| Language Models | Evaluation Inputs | Benchmark Datasets |
-| :---: | :---: | :---: |
-| **3** | **900** | **3** |
-
-`Python` `PyTorch` `Transformers` `Explainable AI`
-
----
-
-### 06 · [LuxNLP](https://github.com/Yash-Gavade/LuxNLP)
-**Luxembourgish Named Entity Recognition**
-
-Developed a multilingual information extraction system
-for Luxembourgish, addressing NLP challenges in
-low-resource languages.
-
-| Corpus Sentences | Test F1-Score |
-| :---: | :---: |
-| **41,723** | **82.16%** |
-
-`XLM-RoBERTa` `Multilingual NLP` `Named Entity Recognition`
-
----
-
-<div align="center">
 
 ## Education
 
@@ -203,21 +193,19 @@ low-resource languages.
 University of Trier, Germany
 
 **B.Tech. Computer Engineering**  
-Somaiya Vidyavihar University, India  
-CGPA: **9.10/10**
+Somaiya Vidyavihar University, India · **9.10/10 CGPA**
 
 ---
 
 ## Let's Connect
 
-Open to opportunities and collaborations in
-Artificial Intelligence, NLP, Machine Learning,
-Data Science and Data Analytics.
+Open to working student roles, internships,
+research collaborations and graduate opportunities.
 
 **Germany · Luxembourg · Europe**
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-gavade/)
-[![Email](https://img.shields.io/badge/Get_in_Touch-047857?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashgavade10@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-gavade/)
+[![Email](https://img.shields.io/badge/Email-Get_in_Touch-047857?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashgavade10@gmail.com)
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:123D32,100:047857&height=10&section=footer" />
 
